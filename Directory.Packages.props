@@ -4,6 +4,7 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
+    <PackageVersion Include="Aspire.Hosting" Version="13.6.5" />
     <!-- Core Dependencies -->
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.9.0" />
@@ -14,10 +15,10 @@
 
     <!-- Serialization -->
     <!-- Keep the 2.x line until a 3.x migration is tested. Use 2.5.301 or later on 2.x; 2.5.192 and earlier carry GHSA-4qm4-8hg2-g2xm. -->
-    <PackageVersion Include="MessagePack" Version="2.5.301" />
+    <PackageVersion Include="MessagePack" Version="2.5.307" />
 
     <!-- ASP.NET Core and OpenAPI -->
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.14" />
     <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.2.3" />
     <!-- 2.4.1 and earlier carry GHSA-v5pm-xwqc-g5wc (High). Do not lower this floor. -->
     <PackageVersion Include="Microsoft.OpenApi" Version="2.12.2" />
